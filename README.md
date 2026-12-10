@@ -1,5 +1,6 @@
 # 📄 RAG Document Chatbot
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://vicky-kumar-rag-chatbot.streamlit.app/)
 [![CI](https://github.com/VICKYRAJ23/rag-document-chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/VICKYRAJ23/rag-document-chatbot/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1.x-1C3C3C)
@@ -8,6 +9,8 @@
 > Originally built as a course project at Bennett University; rebuilt and extended in December 2026.
 
 A **Retrieval-Augmented Generation (RAG)** chatbot that answers questions about your own documents (PDF, TXT, Markdown) and cites the passages it used. It runs **for free on your laptop** with open Hugging Face models, and switches to **OpenAI** automatically if you set an API key.
+
+**Live demo: [vicky-kumar-rag-chatbot.streamlit.app](https://vicky-kumar-rag-chatbot.streamlit.app/)** — click *Try the sample document*, then ask a question. The first answer after the app wakes up can take up to a minute while the model loads.
 
 ## How it works
 
