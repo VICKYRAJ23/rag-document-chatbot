@@ -22,6 +22,9 @@ def get_llm(settings: Settings) -> BaseLanguageModel:
     pipeline = HuggingFacePipeline.from_model_id(
         model_id=settings.local_llm,
         task="text-generation",
+        # "auto" keeps the checkpoint's own precision (bfloat16 for Qwen2.5), which
+        # halves memory versus float32 so it fits small free-tier cloud machines.
+        model_kwargs={"dtype": "auto", "low_cpu_mem_usage": True},
         pipeline_kwargs={
             "max_new_tokens": settings.max_new_tokens,
             "do_sample": False,
