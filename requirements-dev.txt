@@ -1,0 +1,9 @@
+# Lightweight set used by CI: no model downloads, no API keys.
+langchain-core>=1.9,<2
+langchain-community>=0.4,<0.5
+langchain-text-splitters>=1.2,<2
+faiss-cpu>=1.16
+pypdf>=5
+python-dotenv>=1.0
+pytest>=8
+ruff>=0.6
