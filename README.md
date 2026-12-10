@@ -119,4 +119,4 @@ The tests use LangChain's deterministic fake embeddings and a fake LLM, so they 
 
 ## Author
 
-**Vicky Raj** · [LinkedIn](https://www.linkedin.com/in/vickyraj-ai) · [GitHub](https://github.com/VICKYRAJ23)
+**Vicky Kumar** · [LinkedIn](https://www.linkedin.com/in/vickyraj-ai) · [GitHub](https://github.com/VICKYRAJ23)
